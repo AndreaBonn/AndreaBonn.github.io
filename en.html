@@ -671,7 +671,7 @@
   .intro-points li { position: relative; padding-left: 17px; margin-bottom: 6px; }
   .intro-points li::before { content: '\25B8'; position: absolute; left: 0; top: 1px; color: var(--gold); font-size: 12px; }
 
-  .honors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 40px; }
+  .honors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 40px; }
   .honor { background: var(--surface); border-top: 2px solid var(--gold); padding: 12px 14px; min-width: 0; }
   .honor b { display: block; font-size: 14.5px; font-weight: 600; line-height: 1.3; margin-bottom: 4px; }
   .honor span { display: block; font-size: 13px; line-height: 1.4; color: var(--ink-mid); }
@@ -931,7 +931,6 @@
       <div class="honors reveal">
         <div class="honor"><b>University speaker</b><span>8-hour course on AI for coding, University of Cagliari, April 2026</span></div>
         <div class="honor"><b>RCE vulnerability reported</b><span>Credited in the WinBoat v0.9.1 security release</span></div>
-        <div class="honor"><b>2 GitHub Marketplace Actions</b><span>AI PR Reviewer and AI Changelog Generator</span></div>
       </div>
 
       <section id="experience" class="reveal">
@@ -959,12 +958,12 @@
                 <div class="exp-period">Oct 2025 → present</div>
               </div>
               <ul class="exp-bullets screen-only">
-                <li>Production AI systems on client projects: real-time voice AI, agents for documents and accounting, RAG for regulatory compliance (details in Client Projects).</li>
+                <li>AI systems on client projects, from prototype to production: agents for a regulated financial institution, real-time voice AI, agents for documents and accounting, RAG for regulatory compliance (details in Client Projects).</li>
                 <li>Tutor for university interns: training path and final evaluation.</li>
                 <li>Technical interviews to hire Data Scientists and AI Engineers after the acquisition.</li>
               </ul>
               <div class="exp-desc print-only">
-                AI Engineering focus: AI agents and agentic workflows with MCP, tool use, sub-agents and LLM integration (OpenAI, Anthropic). Production AI systems on client projects, including real-time conversational voice AI, agents for document and accounting automation, and RAG for compliance validation against regulatory corpora. Claude Code, Windsurf and Gemini CLI in production. Academic tutor for university interns. Technical interviews for hiring Data Scientists and AI Engineers post-acquisition.
+                AI Engineering focus: AI agents and agentic workflows with MCP, tool use, sub-agents and LLM integration (OpenAI, Anthropic). AI systems on client projects, from prototype to production, including agents for a regulated financial institution, real-time conversational voice AI, agents for document and accounting automation, and RAG for compliance validation against regulatory corpora. Claude Code, Windsurf and Gemini CLI in production. Academic tutor for university interns. Technical interviews for hiring Data Scientists and AI Engineers post-acquisition.
               </div>
               <div class="exp-tags">
                 <span class="tag">AI Agents</span>
@@ -1041,6 +1040,7 @@
               <li>LLM gateway with agent identity (Keycloak), policy-as-code (OPA/Rego), append-only audit trail and EU data residency.</li>
               <li>Multi-tenant control plane designed and built single-handedly: human-in-the-loop approvals, policy blocks, per-agent costs (FinOps).</li>
               <li>Sandboxed agent with <b>19 MCP tools</b> and <b>100 policy rules</b>, fail-closed multi-user isolation; enterprise chat assistant in a client trial.</li>
+              <li>Same principle on a client project: a read-only agent that investigates incidents on an AWS data platform (Glue, Step Functions, logs, S3) the way a data engineer would, built with Claude Agent SDK, with personal data redacted before anything is shown.</li>
             </ul>
           </details>
           <div class="exp-tags">
@@ -1048,6 +1048,30 @@
             <span class="tag">MCP</span>
             <span class="tag">OPA/Rego</span>
             <span class="tag">FastAPI · React</span>
+          </div>
+        </div>
+
+        <div class="exp-item" id="prj-finreg">
+          <div class="exp-meta">
+            <div class="exp-role">AI Agents for a Regulated Financial Institution</div>
+          </div>
+          <div class="exp-lead">
+            Agents for the complaints office and internal policy management of a regulated financial institution. They prepare drafts that a person approves and never act on the customer directly.
+          </div>
+          <div class="exp-results"><span>every draft approved by an operator</span><span>sources cited</span><span>Azure in the EU Data Zone</span></div>
+          <details class="exp-more">
+            <summary>Technical details</summary>
+            <ul class="exp-bullets">
+              <li>Complaints agent: separates complaints from general requests, classifies them with a confidence score and drafts the case note and reply citing only the sources it retrieved (contract terms, banking ombudsman decisions, reply templates).</li>
+              <li>Deterministic rules after the model: reply deadlines per category and, below the confidence threshold, hand-off to an operator. Behavioral tests run without network calls.</li>
+              <li>On Azure: Azure OpenAI in the EU Data Zone and an infrastructure-check agent built with Microsoft Agent Framework on AI Foundry, which probes AI Search, Cosmos DB, Blob Storage and Key Vault and records the evidence for every step.</li>
+            </ul>
+          </details>
+          <div class="exp-tags">
+            <span class="tag">Azure AI Foundry</span>
+            <span class="tag">Agent Framework</span>
+            <span class="tag">RAG</span>
+            <span class="tag">Human-in-the-Loop</span>
           </div>
         </div>
 
@@ -1080,14 +1104,15 @@
             <div class="exp-role">Real-Time Conversational Voice AI Systems</div>
           </div>
           <div class="exp-lead">
-            Low-latency speech-to-speech AI conversation, with automated evaluation of interactions.
+            Low-latency speech-to-speech AI conversation with automated evaluation of interactions, in two training projects: soft-skills practice and simulated customer phone calls.
           </div>
-          <div class="exp-results"><span>multi-provider fallback</span><span>hallucination checks</span></div>
+          <div class="exp-results"><span>multi-provider fallback</span><span>hallucination checks</span><span>2 projects</span></div>
           <details class="exp-more">
             <summary>Technical details</summary>
             <ul class="exp-bullets">
               <li>OpenAI Realtime API, Gemini Live and streaming transcription (AssemblyAI), with multi-provider fallback and circuit breakers.</li>
               <li>RAG knowledge base queried via function calling; hallucination checks during evaluation.</li>
+              <li>In the second project, Anthropic and OpenAI models generate the missions and score the sessions; providers sit behind interfaces, with a simulated mode for tests that make no network calls.</li>
             </ul>
           </details>
           <div class="exp-tags">
@@ -1125,20 +1150,22 @@
             <div class="exp-role">AI Agents for Document &amp; Finance Automation</div>
           </div>
           <div class="exp-lead">
-            Automation of document and accounting processes, such as reconciliation of related documents.
+            Automation of document and accounting processes: reconciling invoices and payment advices against ERP data.
           </div>
-          <div class="exp-results"><span>output validated with Pydantic</span><span>ERP integration</span></div>
+          <div class="exp-results"><span>output validated with Pydantic</span><span>ERP integration</span><span>multimodal LLMs</span></div>
           <details class="exp-more">
             <summary>Technical details</summary>
             <ul class="exp-bullets">
               <li>Agents with function calling and validated output (Pydantic); extraction from XML, PDF and digitally signed files.</li>
               <li>Deterministic matching with tolerances and confidence scoring, ERP integration and human review of uncertain cases.</li>
+              <li>Multimodal LLMs read payment advices from scanned PDFs, images and emails with attachments: the model only extracts, while matching, confidence and posting stay in tested deterministic functions.</li>
             </ul>
           </details>
           <div class="exp-tags">
             <span class="tag">AI Agent</span>
             <span class="tag">Document AI</span>
             <span class="tag">Information Extraction</span>
+            <span class="tag">Multimodal LLM</span>
           </div>
         </div>
 
@@ -1158,12 +1185,7 @@
         <div class="callout">
           <div class="callout-label">AI you can control</div>
           <div class="callout-text">Agents with identity, policy and audit, built for regulated industries.</div>
-          <a class="callout-proof" href="#prj-governance">Proof: AI governance platform</a>
-        </div>
-        <div class="callout">
-          <div class="callout-label">I teach and hire</div>
-          <div class="callout-text">Tutor for interns, technical hiring interviews, an 8-hour university course.</div>
-          <a class="callout-proof" href="#speaker">Proof: course at the University of Cagliari</a>
+          <a class="callout-proof" href="#prj-finreg">Proof: agents for a financial institution</a>
         </div>
       </section>
 
@@ -1180,6 +1202,7 @@
           <a class="sk strong" href="#prj-compliance">FastAPI</a>
           <a class="sk strong" href="#prj-rag">AWS Bedrock</a>
           <a class="sk strong" href="#prj-governance">Policy-as-Code</a>
+          <a class="sk strong" href="#prj-finreg">Azure AI Foundry</a>
         </div>
 
         <div class="skills-rest">
@@ -1198,6 +1221,9 @@
               <span class="sk">Human-in-the-Loop</span>
               <span class="sk">Realtime Voice</span>
               <span class="sk">Sub-agents</span>
+              <span class="sk">Microsoft Agent Framework</span>
+              <span class="sk">Claude Agent SDK</span>
+              <span class="sk">Haystack</span>
               <span class="sk">Hugging Face</span>
               <span class="sk">Ollama</span>
               <span class="sk">LLM Eval</span>
@@ -1243,17 +1269,56 @@
           </div>
 
           <div class="skill-group">
-            <div class="skill-cat">MLOps & Cloud</div>
+
+            <div class="skill-cat">Cloud</div>
+
             <div class="skill-list">
-              <span class="sk">Docker</span>
-              <span class="sk">FastAPI</span>
-              <span class="sk">AWS S3</span>
-              <span class="sk">Athena</span>
+
+              <span class="sk">Azure AI Foundry</span>
+
+              <span class="sk">Azure OpenAI</span>
+
+              <span class="sk">Azure AI Search</span>
+
+              <span class="sk">Cosmos DB</span>
+
               <span class="sk">AWS Bedrock</span>
-              <span class="sk">pgvector</span>
-              <span class="sk">Flask</span>
-              <span class="sk">GitHub</span>
+
+              <span class="sk">AWS S3</span>
+
+              <span class="sk">Athena</span>
+
+              <span class="sk">Glue</span>
+
+              <span class="sk">Step Functions</span>
+
             </div>
+
+          </div>
+
+
+          <div class="skill-group">
+
+            <div class="skill-cat">MLOps & Dev</div>
+
+            <div class="skill-list">
+
+              <span class="sk">Docker</span>
+
+              <span class="sk">FastAPI</span>
+
+              <span class="sk">PostgreSQL</span>
+
+              <span class="sk">pgvector</span>
+
+              <span class="sk">OpenTelemetry</span>
+
+              <span class="sk">Flask</span>
+
+              <span class="sk">GitHub Actions</span>
+
+            </div>
+
           </div>
         </div>
       </section>

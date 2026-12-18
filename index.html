@@ -687,7 +687,7 @@
   .intro-points li { position: relative; padding-left: 17px; margin-bottom: 6px; }
   .intro-points li::before { content: '\25B8'; position: absolute; left: 0; top: 1px; color: var(--gold); font-size: 12px; }
 
-  .honors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 40px; }
+  .honors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 40px; }
   .honor { background: var(--surface); border-top: 2px solid var(--gold); padding: 12px 14px; min-width: 0; }
   .honor b { display: block; font-size: 14.5px; font-weight: 600; line-height: 1.3; margin-bottom: 4px; }
   .honor span { display: block; font-size: 13px; line-height: 1.4; color: var(--ink-mid); }
@@ -945,14 +945,13 @@
           </ul>
         </div>
         <p class="intro-text print-only">
-          Da Data Scientist a <strong>AI Engineer</strong>, con <strong>oltre <span>4</span> anni di esperienza</strong> in consulenza data-driven per clienti enterprise. Progetto e porto in produzione sistemi AI: agenti e workflow agentici con MCP e tool use, integrazione LLM (OpenAI, Anthropic), RAG e voice AI in tempo reale. Background in data analysis end-to-end: pipeline, dashboard BI e modelli NLP. <strong>Tutor accademico</strong> per tirocinanti e responsabile <strong>colloqui tecnici</strong> di hiring post-acquisizione. Ho anche tenuto un <strong>corso universitario</strong> intensivo di 8 ore su AI applicata al coding.
+          Da Data Scientist ad <strong>AI Engineer</strong>, con <strong>oltre <span>4</span> anni di esperienza</strong> in consulenza data-driven per clienti enterprise. Progetto e porto in produzione sistemi AI: agenti e workflow agentici con MCP e tool use, integrazione LLM (OpenAI, Anthropic), RAG e voice AI in tempo reale. Background in data analysis end-to-end: pipeline, dashboard BI e modelli NLP. <strong>Tutor accademico</strong> per tirocinanti e responsabile <strong>colloqui tecnici</strong> di hiring post-acquisizione. Ho anche tenuto un <strong>corso universitario</strong> intensivo di 8 ore su AI applicata al coding.
         </p>
       </section>
 
       <div class="honors reveal">
         <div class="honor"><b>Speaker universitario</b><span>Corso di 8 ore su AI per il coding, Università di Cagliari, aprile 2026</span></div>
         <div class="honor"><b>Vulnerabilità RCE segnalata</b><span>Accreditato nella release di sicurezza WinBoat v0.9.1</span></div>
-        <div class="honor"><b>2 GitHub Action su Marketplace</b><span>AI PR Reviewer e AI Changelog Generator</span></div>
       </div>
 
       <section id="esperienza" class="reveal">
@@ -980,12 +979,12 @@
                 <div class="exp-period">Ott 2025 → presente</div>
               </div>
               <ul class="exp-bullets screen-only">
-                <li>Sistemi AI in produzione su commessa: voice AI in tempo reale, agenti per documenti e contabilità, RAG per la conformità normativa (dettagli in Progetti Lavorativi).</li>
+                <li>Sistemi AI su commessa, dal prototipo alla produzione: agenti per un istituto finanziario vigilato, voice AI in tempo reale, agenti per documenti e contabilità, RAG per la conformità normativa (dettagli in Progetti Lavorativi).</li>
                 <li>Tutor dei tirocinanti universitari: percorso formativo e valutazione finale.</li>
                 <li>Colloqui tecnici per assumere Data Scientist e AI Engineer dopo l'acquisizione.</li>
               </ul>
               <div class="exp-desc print-only">
-                Focus AI Engineering: agenti AI e workflow agentici con MCP, tool use, sub-agents e integrazione LLM (OpenAI, Anthropic). Sistemi AI in produzione su commessa, tra cui voice AI conversazionale in tempo reale, agenti per l'automazione documentale e contabile, e RAG per la validazione di conformità su corpus normativi. Claude Code, Windsurf e Gemini CLI in produzione. Tutor accademico per tirocinanti universitari. Colloqui tecnici per hiring Data Scientist e AI Engineer post-acquisizione.
+                Focus AI Engineering: agenti AI e workflow agentici con MCP, tool use, sub-agents e integrazione LLM (OpenAI, Anthropic). Sistemi AI su commessa, dal prototipo alla produzione, tra cui agenti per un istituto finanziario vigilato, voice AI conversazionale in tempo reale, agenti per l'automazione documentale e contabile, e RAG per la validazione di conformità su corpus normativi. Claude Code, Windsurf e Gemini CLI in produzione. Tutor accademico per tirocinanti universitari. Colloqui tecnici per hiring Data Scientist e AI Engineer post-acquisizione.
               </div>
               <div class="exp-tags">
                 <span class="tag">Agenti AI</span>
@@ -1062,6 +1061,7 @@
               <li>Gateway LLM con identità per agenti (Keycloak), policy-as-code (OPA/Rego), audit trail append-only e residenza dati UE.</li>
               <li>Control plane multi-tenant progettato e sviluppato da solo: approvazioni human-in-the-loop, blocchi applicati dalle policy, costi per agente (FinOps).</li>
               <li>Agente in sandbox con <b>19 tool MCP</b> e <b>100 regole di policy</b>, isolamento multi-utente fail-closed; chatbox enterprise in prova presso un cliente.</li>
+              <li>Stesso principio su commessa: agente in sola lettura che indaga sugli incidenti di una piattaforma dati AWS (Glue, Step Functions, log, S3) come farebbe un data engineer, con Claude Agent SDK e dati personali oscurati prima di ogni visualizzazione.</li>
             </ul>
           </details>
           <div class="exp-tags">
@@ -1069,6 +1069,30 @@
             <span class="tag">MCP</span>
             <span class="tag">OPA/Rego</span>
             <span class="tag">FastAPI · React</span>
+          </div>
+        </div>
+
+        <div class="exp-item" id="prj-finreg">
+          <div class="exp-meta">
+            <div class="exp-role">Agenti AI per un Istituto Finanziario Vigilato</div>
+          </div>
+          <div class="exp-lead">
+            Agenti per l'ufficio reclami e per la normativa interna di un istituto finanziario vigilato. Preparano bozze che una persona valida, senza azioni dirette verso il cliente.
+          </div>
+          <div class="exp-results"><span>ogni bozza validata da un operatore</span><span>fonti citate</span><span>Azure in Data Zone UE</span></div>
+          <details class="exp-more">
+            <summary>Dettagli tecnici</summary>
+            <ul class="exp-bullets">
+              <li>Agente reclami: separa i reclami dalle richieste generiche, li classifica con un punteggio di confidenza e redige nota istruttoria e bozza di risposta citando solo le fonti recuperate (condizioni contrattuali, decisioni ABF, template di risposta).</li>
+              <li>Regole deterministiche a valle del modello: termini di risposta per categoria e, sotto la soglia di confidenza, passaggio del caso all'operatore. Test comportamentali eseguibili senza chiamate di rete.</li>
+              <li>Su Azure: Azure OpenAI in Data Zone UE e un agente di verifica dell'infrastruttura con Microsoft Agent Framework su AI Foundry, che controlla AI Search, Cosmos DB, Blob Storage e Key Vault registrando l'evidenza di ogni passo.</li>
+            </ul>
+          </details>
+          <div class="exp-tags">
+            <span class="tag">Azure AI Foundry</span>
+            <span class="tag">Agent Framework</span>
+            <span class="tag">RAG</span>
+            <span class="tag">Human-in-the-Loop</span>
           </div>
         </div>
 
@@ -1101,14 +1125,15 @@
             <div class="exp-role">Sistemi di Voice AI Conversazionale in Tempo Reale</div>
           </div>
           <div class="exp-lead">
-            Conversazione voce-a-voce a bassa latenza con un agente AI, e valutazione automatica delle interazioni.
+            Conversazione voce-a-voce a bassa latenza con un agente AI e valutazione automatica delle interazioni, in due progetti di formazione: allenamento alle soft skill e simulazione di telefonate con i clienti.
           </div>
-          <div class="exp-results"><span>fallback multi-provider</span><span>controllo delle allucinazioni</span></div>
+          <div class="exp-results"><span>fallback multi-provider</span><span>controllo delle allucinazioni</span><span>2 progetti</span></div>
           <details class="exp-more">
             <summary>Dettagli tecnici</summary>
             <ul class="exp-bullets">
               <li>OpenAI Realtime API, Gemini Live e trascrizione in streaming (AssemblyAI), con fallback multi-provider e circuit breaker.</li>
               <li>Knowledge base RAG interrogata via function calling; controllo delle allucinazioni in fase di valutazione.</li>
+              <li>Nel secondo progetto, missioni generate e sessioni valutate con modelli Anthropic e OpenAI; provider dietro interfacce, con una modalità simulata per i test senza chiamate di rete.</li>
             </ul>
           </details>
           <div class="exp-tags">
@@ -1146,20 +1171,22 @@
             <div class="exp-role">Agenti AI per Document &amp; Finance Automation</div>
           </div>
           <div class="exp-lead">
-            Automazione di processi documentali e contabili, come la riconciliazione di documenti correlati.
+            Automazione di processi documentali e contabili: riconciliazione di fatture e di avvisi di pagamento con i dati dell'ERP.
           </div>
-          <div class="exp-results"><span>output validato con Pydantic</span><span>integrazione ERP</span></div>
+          <div class="exp-results"><span>output validato con Pydantic</span><span>integrazione ERP</span><span>LLM multimodali</span></div>
           <details class="exp-more">
             <summary>Dettagli tecnici</summary>
             <ul class="exp-bullets">
               <li>Agenti con function calling e output validato (Pydantic); estrazione da XML, PDF e file con firma digitale.</li>
               <li>Matching deterministico con tolleranze e scoring di confidenza, integrazione ERP e revisione umana dei casi dubbi.</li>
+              <li>LLM multimodali per leggere avvisi di pagamento da PDF scansionati, immagini ed email con allegati: il modello estrae, mentre abbinamento, confidenza e registrazione restano a funzioni deterministiche testate.</li>
             </ul>
           </details>
           <div class="exp-tags">
             <span class="tag">AI Agent</span>
             <span class="tag">Document AI</span>
             <span class="tag">Information Extraction</span>
+            <span class="tag">Multimodal LLM</span>
           </div>
         </div>
 
@@ -1179,12 +1206,7 @@
         <div class="callout">
           <div class="callout-label">AI che si può controllare</div>
           <div class="callout-text">Agenti con identità, policy e audit, pensati per settori regolamentati.</div>
-          <a class="callout-proof" href="#prj-governance">Prova: piattaforma di AI governance</a>
-        </div>
-        <div class="callout">
-          <div class="callout-label">Insegno e seleziono</div>
-          <div class="callout-text">Tutor dei tirocinanti, colloqui tecnici di hiring, corso universitario di 8 ore.</div>
-          <a class="callout-proof" href="#speaker">Prova: corso all'Università di Cagliari</a>
+          <a class="callout-proof" href="#prj-finreg">Prova: agenti per un istituto finanziario</a>
         </div>
       </section>
 
@@ -1201,6 +1223,7 @@
           <a class="sk strong" href="#prj-compliance">FastAPI</a>
           <a class="sk strong" href="#prj-rag">AWS Bedrock</a>
           <a class="sk strong" href="#prj-governance">Policy-as-Code</a>
+          <a class="sk strong" href="#prj-finreg">Azure AI Foundry</a>
         </div>
 
         <div class="skills-rest">
@@ -1219,6 +1242,9 @@
               <span class="sk">Human-in-the-Loop</span>
               <span class="sk">Realtime Voice</span>
               <span class="sk">Sub-agents</span>
+              <span class="sk">Microsoft Agent Framework</span>
+              <span class="sk">Claude Agent SDK</span>
+              <span class="sk">Haystack</span>
               <span class="sk">Hugging Face</span>
               <span class="sk">Ollama</span>
               <span class="sk">LLM Eval</span>
@@ -1264,17 +1290,56 @@
           </div>
 
           <div class="skill-group">
-            <div class="skill-cat">MLOps & Cloud</div>
+
+            <div class="skill-cat">Cloud</div>
+
             <div class="skill-list">
-              <span class="sk">Docker</span>
-              <span class="sk">FastAPI</span>
-              <span class="sk">AWS S3</span>
-              <span class="sk">Athena</span>
+
+              <span class="sk">Azure AI Foundry</span>
+
+              <span class="sk">Azure OpenAI</span>
+
+              <span class="sk">Azure AI Search</span>
+
+              <span class="sk">Cosmos DB</span>
+
               <span class="sk">AWS Bedrock</span>
-              <span class="sk">pgvector</span>
-              <span class="sk">Flask</span>
-              <span class="sk">GitHub</span>
+
+              <span class="sk">AWS S3</span>
+
+              <span class="sk">Athena</span>
+
+              <span class="sk">Glue</span>
+
+              <span class="sk">Step Functions</span>
+
             </div>
+
+          </div>
+
+
+          <div class="skill-group">
+
+            <div class="skill-cat">MLOps & Dev</div>
+
+            <div class="skill-list">
+
+              <span class="sk">Docker</span>
+
+              <span class="sk">FastAPI</span>
+
+              <span class="sk">PostgreSQL</span>
+
+              <span class="sk">pgvector</span>
+
+              <span class="sk">OpenTelemetry</span>
+
+              <span class="sk">Flask</span>
+
+              <span class="sk">GitHub Actions</span>
+
+            </div>
+
           </div>
         </div>
       </section>
